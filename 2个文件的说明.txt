@@ -1,0 +1,38 @@
+这里有两个文件，内容完全一样：
+
+| 文件 | 大小 | 用途 |
+|---|---|---|
+| `dist/personal-quarterly-report-v1.0.0.zip` | 70.5 KB | **上传或传播用这个** |
+| `dist/personal-quarterly-report.skill` | 70.5 KB | 同一份内容的另一种扩展名；如果某个渠道只识别 `.skill`，就用这个 |
+
+## zip 的结构
+
+解压后是一个文件夹，`SKILL.md` 就在它第一层：
+
+```
+personal-quarterly-report/
+├── SKILL.md
+├── README.md
+├── LICENSE
+├── agents/openai.yaml
+├── evals/evals.json
+├── examples/
+│   ├── report.example.json
+│   └── 示例季报（假数据）.docx
+├── references/
+│   ├── chapters.md
+│   └── material-intake.md
+└── scripts/
+    ├── __init__.py
+    └── build_report.py
+```
+
+**文件夹名必须和 `SKILL.md` 里的 `name` 字段一致**；两者都是 `personal-quarterly-report`，符合要求。
+
+## 上传步骤
+
+1. WorkBuddy → 技能管理 → 上传 Skill
+2. 选 `personal-quarterly-report-v1.0.0.zip`
+3. 装好后新开一个会话（当前会话的技能列表是启动时加载的，不会自动刷新）
+
+然后说「写季报」，它就会开始问你「这一期写的是哪段时间」。
